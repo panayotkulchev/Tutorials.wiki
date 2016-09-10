@@ -1,5 +1,5 @@
-Shift+Alt+N - create new class, interface ...
-Ctrl+Shift+F - format code
-Ctrl+Shift+R - open class by name
-Ctrl+Shift+E - switch between opened tabs
-Ctrl+F11 - run
+Shift+Alt+N - create new class, interface ...  
+Ctrl+Shift+F - format code  
+Ctrl+Shift+R - open class by name  
+Ctrl+Shift+E - switch between opened tabs  
+Ctrl+F11 - run  
